@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "383731633364",
+    "project_id": "scholar-app-f6141",
+    "storage_bucket": "scholar-app-f6141.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:383731633364:android:c37391302d35ab7f42ff41",
+        "android_client_info": {
+          "package_name": "com.example.scholar_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBX_VTv_8Qq2RlRMKr-eMvkI3MO9LAdVw0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:383731633364:android:9826aeeccf881d2642ff41",
+        "android_client_info": {
+          "package_name": "com.example.untitled"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBX_VTv_8Qq2RlRMKr-eMvkI3MO9LAdVw0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
